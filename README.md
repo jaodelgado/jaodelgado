@@ -18,8 +18,6 @@ I build web and Android apps. On the web, I work with React and TypeScript on th
 
 | Project | What it does | Implementation |
 |---|---|---|
-| [**PDI Template**](https://github.com/JoaoMelloD/pdi-template-mello) | Publishes a personal roadmap with goals, contributions and skills. | React, TypeScript and TanStack Start, with a password-protected admin area and Cloudflare D1 for storage. |
-| [**CadastroNinjas**](https://github.com/JoaoMelloD/CadastroNinjas) | Manages ninja profiles and the missions assigned to them. | Java and Spring Boot, with separate services for ninjas and missions and DTOs for the API. |
 
 ### Tech stack
 
